@@ -4,6 +4,6 @@
 
 module github.com/Kevit-Chatomate/go-mail
 
-go 1.20
+go 1.25.0
 
-require golang.org/x/text v0.22.0
+require golang.org/x/text v0.39.0
